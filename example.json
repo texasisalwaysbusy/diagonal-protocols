@@ -1,0 +1,10 @@
+{
+  "amplitudes": {"00": 1, "11": 1},
+  "tree": {"qubit": 0, "outcomes": {
+    "first": {"diagonal": ["3/5", "4/5"], "next": {"qubit": 1, "outcomes": {
+      "zero": {"diagonal": [1, 0], "next": null},
+      "one": {"diagonal": [0, 1], "next": null}
+    }}},
+    "second": {"diagonal": ["4/5", "-3/5"], "next": null}
+  }}
+}
